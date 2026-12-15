@@ -10,6 +10,10 @@ on:
   
 jobs:
   dependencies:
+    # This job only documents dependencies for the dependency graph.
+    # The referenced repositories are not GitHub Actions, so the job must never execute.
+    if: false
+    runs-on: ubuntu-latest
     steps:
       - name: PSFramework
         uses: PowershellFrameworkCollective/psframework@4f5687528ea7a74a62b6177d94eb86567a5e6f0b # version 1.0.13
