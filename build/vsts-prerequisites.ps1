@@ -3,7 +3,7 @@ Write-Host "The user running is: $($env:UserName)"
 
 $modules = @("PSFramework", "PSScriptAnalyzer", "PSOAuthHelper", "PowerShellGet", "PackageManagement")
 
-Install-Module "Pester" -MaximumVersion 4.99.99 -Force -Confirm:$false -Scope CurrentUser -AllowClobber -SkipPublisherCheck
+Install-Module "Pester" -MinimumVersion 6.0.0 -Force -Confirm:$false -Scope CurrentUser -AllowClobber -SkipPublisherCheck
 
 foreach ($item in $modules) {
     
